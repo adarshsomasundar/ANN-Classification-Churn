@@ -45,4 +45,8 @@ The primary objective is to demonstrate how Deep Learning models can be deployed
 
 The application provides a predicted churn probability and a classification indicating whether a customer is likely to churn.
 
+## Demo
+
+Link: https://ann-classification-churn-dzvwwlvyujeapppphguaqt6a.streamlit.app/
+
 **
